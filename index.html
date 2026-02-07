@@ -929,30 +929,67 @@
         });
 
         // 🖱️ drag
-        document.querySelectorAll(".images img").forEach(img => {
-            img.addEventListener("dragstart", e => {
-                draggedItem = e.target.dataset.name;
-            });
-        });
+        // 🖱️ drag
+document.querySelectorAll(".images img").forEach(img => {
+    img.addEventListener("dragstart", e => {
+        draggedItem = e.target.dataset.name;
+    });
+});
 
-        // 📥 drop
-        const dropZone = document.getElementById("dropZone");
-        dropZone.addEventListener("dragover", e => e.preventDefault());
+// 📥 drop
+const dropZone = document.getElementById("dropZone");
+dropZone.addEventListener("dragover", e => e.preventDefault());
 
-        dropZone.addEventListener("drop", () => {
-            const result = document.getElementById("soundResult");
+dropZone.addEventListener("drop", () => {
+    const result = document.getElementById("soundResult");
 
-            if (draggedItem === currentSound) {
-                audio.pause();
-                audio.currentTime = 0;
+    
+    dropZone.innerHTML = "";
 
-                result.textContent = "Great Job! 🎉👏";
-                result.style.color = "green";
-            } else {
-                result.textContent = "Oops! Try Again 😄";
-                result.style.color = "red";
-            }
-        });
+    
+    const imgToDrop = document.querySelector(`.images img[data-name="${draggedItem}"]`);
+
+    if (draggedItem === currentSound) {
+        
+        const clonedImg = imgToDrop.cloneNode(true);
+        clonedImg.style.width = "80px";
+        clonedImg.style.height = "auto";
+        dropZone.appendChild(clonedImg);
+
+        audio.pause();
+        audio.currentTime = 0;
+
+        result.textContent = "Great Job! 🎉👏";
+        result.style.color = "green";
+    } else {
+        result.textContent = "Oops! Try Again 😄";
+        result.style.color = "red";
+    }
+});
+
+
+document.getElementById("playSoundBtn").addEventListener("click", async () => {
+    const keys = Object.keys(sounds);
+    const randomKey = keys[Math.floor(Math.random() * keys.length)];
+    currentSound = randomKey;
+
+    
+    dropZone.innerHTML = "";
+    document.getElementById("soundResult").textContent = "";
+
+    audio.pause();
+    audio.currentTime = 0;
+
+    audio = new Audio(sounds[randomKey]);
+    audio.preload = "auto";
+
+    try {
+        await audio.play();
+        console.log("Sound playing:", currentSound);
+    } catch (err) {
+        console.warn("Audio blocked, click again", err);
+    }
+});
     </script>
 </body>
 
