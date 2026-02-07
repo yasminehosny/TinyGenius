@@ -1,24 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Login Page</title>
   <style>
-    body { margin:0; display:flex; justify-content:center; align-items:center; height:100vh; font-family:'Comic Sans MS', cursive; background:linear-gradient(135deg,#FFDEE9,#B5FFFC);}
-    form { width:70vw; max-width:400px; padding:25px; border-radius:20px; background:linear-gradient(145deg,#FFB6C1,#87CEFA); box-shadow:0 10px 25px rgba(0,0,0,0.2); display:flex; flex-direction:column; gap:15px; color:#333;}
-    header h1 { text-align:center; color:#FF4500; margin-bottom:20px; }
-    label { display:flex; flex-direction:column; font-weight:bold; font-size:16px; }
-    input { padding:10px; border-radius:10px; border:1px solid #ccc; margin-top:5px; font-size:14px; }
-    input[type="submit"] { width:120px; align-self:center; padding:10px; border:none; border-radius:15px; background:linear-gradient(45deg,#FF6347,#FFD700); color:white; font-weight:bold; font-size:16px; cursor:pointer; box-shadow:0 5px 15px rgba(0,0,0,0.2); transition:transform 0.3s, box-shadow 0.3s;}
-    input[type="submit"]:hover { transform:scale(1.1); box-shadow:0 8px 20px rgba(0,0,0,0.3);}
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(135deg, #FFDEE9, #B5FFFC);
+    }
+
+    form {
+      width: 70vw;
+      max-width: 400px;
+      padding: 25px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #FFB6C1, #87CEFA);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      color: #333;
+    }
+
+    header h1 {
+      text-align: center;
+      color: #FF4500;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: flex;
+      flex-direction: column;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      margin-top: 5px;
+      font-size: 14px;
+    }
+
+    input[type="submit"] {
+      width: 120px;
+      align-self: center;
+      padding: 10px;
+      border: none;
+      border-radius: 15px;
+      background: linear-gradient(45deg, #FF6347, #FFD700);
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
   </style>
 </head>
+
 <body>
   <main>
     <section aria-label="Login Form">
       <form id="loginForm">
-        <header><h1>Login</h1></header>
+        <header>
+          <h1>Login</h1>
+        </header>
 
         <label for="email">Email:
           <input type="email" id="email" placeholder="Enter your email" required>
@@ -36,7 +96,7 @@
   <script>
     const form = document.getElementById("loginForm");
 
-    form.addEventListener("submit", function(e){
+    form.addEventListener("submit", function (e) {
       e.preventDefault();
 
       const email = document.getElementById("email").value;
@@ -44,12 +104,12 @@
 
       let users = JSON.parse(localStorage.getItem("users")) || [];
 
-      // البحث عن المستخدم
+
       const user = users.find(u => u.email === email && u.password === password);
 
-      if(user){
+      if (user) {
         alert(`Welcome ${user.name}!`);
-        // ممكن نضيف redirect للصفحة الرئيسية
+
         window.location.href = "index.html";
       } else {
         alert("Invalid email or password!");
@@ -59,4 +119,5 @@
     });
   </script>
 </body>
+
 </html>

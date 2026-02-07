@@ -12,13 +12,13 @@
             padding: 0;
             box-sizing: border-box;
             font-family: 'Comic Sans MS', cursive;
-        
+
         }
 
         p {
             color: gray;
         }
-       
+
 
         header {
             position: fixed;
@@ -92,7 +92,11 @@
 
         /* about section */
         #about,
-        #tips, #activity ,#contact ,#rate,#math{
+        #tips,
+        #activity,
+        #contact,
+        #rate,
+        #math {
 
             height: 50vh;
             border-radius: 10px;
@@ -100,7 +104,7 @@
             margin: 10vh auto;
             text-align: center;
             padding: 15px;
-           
+
         }
 
         #about h2,
@@ -190,8 +194,8 @@
         #tips {
             text-align: left;
             height: 80vh;
-            
-            
+
+
         }
 
         #tips details {
@@ -202,7 +206,8 @@
             padding: 5px;
 
         }
-        #tips details:hover{
+
+        #tips details:hover {
             margin: 5vh;
         }
 
@@ -210,383 +215,395 @@
             text-align: center;
             color: #FF6347;
         }
-        #tips summary{
+
+        #tips summary {
             color: gray
         }
-        #tips summary i{
+
+        #tips summary i {
             font-size: 30px;
-            color:  #e698a4;
+            color: #e698a4;
         }
+
         #tips details[open] {
-    background-color: #fff0f5;
-    transition: 0.3s;
-}
+            background-color: #fff0f5;
+            transition: 0.3s;
+        }
 
         /* activities */
-    
-
-#activity{
-    height: 60vh;
-}
-#activity h2 {
-    color: #FF6347;
-   
-    margin-bottom: 2vh;
-   
-}
-
-.activity-item {
-    margin: 2vh 0;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    justify-content: center;
-    font-size: 25px;
-}
-
-.icon {
-    font-size: 35px;
-}
-
-progress, meter {
-    width: 200px;
-    height: 20px;
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-progress::-webkit-progress-bar {
-    background-color: #eee;
-}
-
-progress::-webkit-progress-value {
-    background-color: #FFB6C1;
-}
-
-meter::-webkit-meter-bar {
-    background-color: #eee;
-}
-
-meter::-webkit-meter-optimum-value {
-    background-color: #87CEFA;
-}
-
-.value {
-    font-weight: bold;
-    font-size: 1.2rem;
-}
-
-/* contact */
-#contact {
-  height: 90vh;
-}
-
-/* title */
-#contact h2 {
-    text-align: center;
-    font-size: 2rem;
-    margin-bottom: 40px;
-    color: #FF4500;
-}
-
-/* layout */
-.contact-content {
-    display: flex;
-    gap: 40px;
-    align-items: stretch;
-}
-
-/* image */
-#imgform {
-    flex: 1;
-    border-radius: 15px;
-    overflow: hidden;
-    height: 65vh;
-}
-
-#imgform img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-/* form side */
-#form {
-    flex: 1;
-   
-}
-
-/* form card */
-#form form {
-    background-color: #ffffff;
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
-    height: 65vh;
-
-}
-
-/* labels */
-#form label {
-    display: block;
-    margin-bottom: 6px;
-    font-weight: bold;
-    color: #FF6347;
-}
-
-/* inputs */
-#form input,
-#form textarea {
-    width: 100%;
-    padding: 5px;
-    margin-bottom: 15px;
-    border-radius: 10px;
-    border: 2px solid #FFB6C1;
-    outline: none;
-    font-size: 14px;
-}
-
-#form input:focus,
-#form textarea:focus {
-    border-color: #87CEFA;
-}
-
-/* button */
-#form button {
-    width: 30%;
-    padding: 14px;
-    background: linear-gradient(145deg, #FFB6C1, #FF6347);
-    color: white;
-    border: none;
-    border-radius: 15px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-#form button:hover {
-    background: linear-gradient(145deg, #FF6347, #FF4500);
-    transform: scale(1.03);
-}
 
 
-/* math */
-#math{
-    height: 60vh;
-    padding-top: 8vh;
-}
+        #activity {
+            height: 60vh;
+        }
+
+        #activity h2 {
+            color: #FF6347;
+
+            margin-bottom: 2vh;
+
+        }
+
+        .activity-item {
+            margin: 2vh 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            justify-content: center;
+            font-size: 25px;
+        }
+
+        .icon {
+            font-size: 35px;
+        }
+
+        progress,
+        meter {
+            width: 200px;
+            height: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        progress::-webkit-progress-bar {
+            background-color: #eee;
+        }
+
+        progress::-webkit-progress-value {
+            background-color: #FFB6C1;
+        }
+
+        meter::-webkit-meter-bar {
+            background-color: #eee;
+        }
+
+        meter::-webkit-meter-optimum-value {
+            background-color: #87CEFA;
+        }
+
+        .value {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* contact */
+        #contact {
+            height: 90vh;
+        }
+
+        /* title */
+        #contact h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #FF4500;
+        }
+
+        /* layout */
+        .contact-content {
+            display: flex;
+            gap: 40px;
+            align-items: stretch;
+        }
+
+        /* image */
+        #imgform {
+            flex: 1;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 65vh;
+        }
+
+        #imgform img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* form side */
+        #form {
+            flex: 1;
+
+        }
+
+        /* form card */
+        #form form {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            height: 65vh;
+
+        }
+
+        /* labels */
+        #form label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #FF6347;
+        }
+
+        /* inputs */
+        #form input,
+        #form textarea {
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: 2px solid #FFB6C1;
+            outline: none;
+            font-size: 14px;
+        }
+
+        #form input:focus,
+        #form textarea:focus {
+            border-color: #87CEFA;
+        }
+
+        /* button */
+        #form button {
+            width: 30%;
+            padding: 14px;
+            background: linear-gradient(145deg, #FFB6C1, #FF6347);
+            color: white;
+            border: none;
+            border-radius: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #form button:hover {
+            background: linear-gradient(145deg, #FF6347, #FF4500);
+            transform: scale(1.03);
+        }
+
+
+        /* math */
+        #math {
+            height: 60vh;
+            padding-top: 8vh;
+        }
 
 
 
-h2 {
-    color: #FF6347;
-    font-size: 2rem;
-    margin-bottom: 30px;
-}
+        h2 {
+            color: #FF6347;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
 
 
-.math-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-}
+        .math-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
 
-#answer {
-    width: 60%;
-    padding: 10px;
-    font-size: 1rem;
-    border-radius: 8px;
-    border: 2px solid #FFB6C1;
-}
+        #answer {
+            width: 60%;
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 8px;
+            border: 2px solid #FFB6C1;
+        }
 
-#checkAnswer {
-    padding: 10px 20px;
-    background-color: #FFB6C1;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: 0.3s;
-    margin: 5vh 0;
-}
+        #checkAnswer {
+            padding: 10px 20px;
+            background-color: #FFB6C1;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+            margin: 5vh 0;
+        }
 
-#checkAnswer:hover {
-    background-color: #FF6347;
-    color: white;
-}
+        #checkAnswer:hover {
+            background-color: #FF6347;
+            color: white;
+        }
 
-#result {
-    font-weight: bold;
-    font-size: 1.3rem;
-    color: #FF6347;
-}
-/* drop */
-#sound-game{
-    
-    margin: 40px auto;
-    padding: 25px;
-    border: 2px solid gray;
-    border-radius: 15px;
-    box-shadow: 0 0 5px 2px gray;
-   
-}
+        #result {
+            font-weight: bold;
+            font-size: 1.3rem;
+            color: #FF6347;
+        }
 
-#sound-game h2 {
-    text-align: center;  
-    margin-bottom: 20px;  
-       
-}
+        /* drop */
+        #sound-game {
 
-/* layout */
-.game-container{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 50px; 
-}
+            margin: 40px auto;
+            padding: 25px;
+            border: 2px solid gray;
+            border-radius: 15px;
+            box-shadow: 0 0 5px 2px gray;
 
-/* left side */
-.left-side{
-    width: 45%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-}
+        }
 
-/* right side */
-.right-side{
-    width: 45%;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
+        #sound-game h2 {
+            text-align: center;
+            margin-bottom: 20px;
 
-.drop-zone{
-    width: 100%;
-    height: 160px;
-    border: 2px dashed #87CEFA;
-    border-radius: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: bold;
-    color: gray;
-}
-#image{
-       transition: transform 2s;
-}
-#image:hover {
-    transform: scale(1.1); 
-}
-.images img{
-    width: 90px;
-    cursor: grab;
-    border: 2px solid #eee;
-    border-radius: 12px;
-    padding: 5px;
-    transition: transform 2s;
-    
-}
+        }
 
-.images img:hover{
-    transform: scale(1.1);
-}
+        /* layout */
+        .game-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
 
-button{
-    padding: 12px 25px;
-    background: #FFB6C1;
-    border: none;
-    border-radius: 12px;
-    font-weight: bold;
-    cursor: pointer;
-}
+        /* left side */
+        .left-side {
+            width: 45%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
 
-button:hover{
-    background: #FF6347;
-    color: white;
-}
+        /* right side */
+        .right-side {
+            width: 45%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
 
-#soundResult{
-    margin-top: 15px;
-    font-size: 22px;
-    font-weight: bold;
-}
-/*  rating */
-.rating-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-    
-}
+        .drop-zone {
+            width: 100%;
+            height: 160px;
+            border: 2px dashed #87CEFA;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: gray;
+        }
 
-#rating {
-    width: 60%;
-    accent-color: #FF6347; 
-    
-}
+        #image {
+            transition: transform 2s;
+        }
 
-#ratingValue {
-    font-weight: bold;
-    font-size: 1.2rem;
-    color: #FF4500;
-}
+        #image:hover {
+            transform: scale(1.1);
+        }
 
-/* footer */
-#footer {
-    width: 100%;
-     background: linear-gradient(145deg, #db7988, #5198c4);
-    color: #fff;
-    padding: 20px 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    overflow: hidden; 
-    gap: 15px;
-}
+        .images img {
+            width: 90px;
+            cursor: grab;
+            border: 2px solid #eee;
+            border-radius: 12px;
+            padding: 5px;
+            transition: transform 2s;
 
-.footer-icons {
-    display: flex;
-    gap: 20px;
-}
+        }
 
-.footer-icons a {
-    color: #fff;
-    font-size: 24px;
-    transition: color 0.3s, transform 0.3s;
-    padding: 5px ;
-}
+        .images img:hover {
+            transform: scale(1.1);
+        }
 
-.footer-icons a:hover {
-    color: #FF6347;
-    transform: scale(1.2);
-    border-radius: 50%;
-     padding: 5px 8px;
-    background-color: #e698a4;
-}
+        button {
+            padding: 12px 25px;
+            background: #FFB6C1;
+            border: none;
+            border-radius: 12px;
+            font-weight: bold;
+            cursor: pointer;
+        }
 
-#footer p {
-    white-space: nowrap;
-    padding-left: 100%;
-    font-weight: bold;
-    animation: moveText 10s linear infinite;
-    font-size: 16px;
-    color: #FFB6C1;
-}
+        button:hover {
+            background: #FF6347;
+            color: white;
+        }
 
-@keyframes moveText {
-    0% {
-        transform: translateX(0);
-    }
-    100% {
-        transform: translateX(-100%);
-    }
-}
+        #soundResult {
+            margin-top: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
 
+        /*  rating */
+        .rating-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+
+        }
+
+        #rating {
+            width: 60%;
+            accent-color: #FF6347;
+
+        }
+
+        #ratingValue {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #FF4500;
+        }
+
+        /* footer */
+        #footer {
+            width: 100%;
+            background: linear-gradient(145deg, #db7988, #5198c4);
+            color: #fff;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow: hidden;
+            gap: 15px;
+        }
+
+        .footer-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-icons a {
+            color: #fff;
+            font-size: 24px;
+            transition: color 0.3s, transform 0.3s;
+            padding: 5px;
+        }
+
+        .footer-icons a:hover {
+            color: #FF6347;
+            transform: scale(1.2);
+            border-radius: 50%;
+            padding: 5px 8px;
+            background-color: #e698a4;
+        }
+
+        #footer p {
+            white-space: nowrap;
+            padding-left: 100%;
+            font-weight: bold;
+            animation: moveText 10s linear infinite;
+            font-size: 16px;
+            color: #FFB6C1;
+        }
+
+        @keyframes moveText {
+            0% {
+                transform: translateX(0);
+                color: #FF4500;
+            }
+
+            100% {
+                transform: translateX(-100%);
+                color: #5198c4;
+            }
+        }
     </style>
 </head>
 
@@ -597,26 +614,26 @@ button:hover{
             <ul>
                 <li><a href="register.html">Register</a></li>
                 <li><a href="#about">About</a></li>
-                
+
                 <li><a href="#activities">Activities</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
     <section id="home">
-            <img src="./images/home.jpg" alt="">
-        </section>
-        <section id="about">
-            <h2>About TinyGenius</h2>
-            <p>
-                TinyGenius is a fun and educational website designed especially for children. It provides helpful tips
-                and interactive activities that stimulate curiosity and develop essential skills. From creative drawing
-                exercises to practical advice, TinyGenius encourages kids to learn while having fun, helping them grow
-                their imagination, problem-solving abilities, and confidence in a safe and engaging environment.
-            </p>
-        </section>
+        <img src="./images/home.jpg" alt="">
+    </section>
+    <section id="about">
+        <h2>About TinyGenius</h2>
+        <p>
+            TinyGenius is a fun and educational website designed especially for children. It provides helpful tips
+            and interactive activities that stimulate curiosity and develop essential skills. From creative drawing
+            exercises to practical advice, TinyGenius encourages kids to learn while having fun, helping them grow
+            their imagination, problem-solving abilities, and confidence in a safe and engaging environment.
+        </p>
+    </section>
     <main id="activities">
-        
+
         <section id="draw">
             <h2>Let's try to draw this picture together!</h2>
             <section id="canvas">
@@ -650,8 +667,8 @@ button:hover{
         <section id="tips">
             <h2>Daily Life Tips for Kids</h2>
             <details>
-                
-    <summary><i class="fas fa-running"></i> Sports & Activity</summary>
+
+                <summary><i class="fas fa-running"></i> Sports & Activity</summary>
                 <p>Try to move your body every day, even for 10 minutes</p>
                 <p>Playing outside makes you strong and happy</p>
                 <p>Sports teach us teamwork and patience</p>
@@ -663,129 +680,130 @@ button:hover{
                 <p>Healthy food gives you energy to play and learn</p>
             </details>
             <details>
-                 <summary><i class="fas fa-hand-holding-heart"></i> Values & Good Behavior</summary>
+                <summary><i class="fas fa-hand-holding-heart"></i> Values & Good Behavior</summary>
                 <p>Be kind and help others whenever you can</p>
                 <p>Always say "please" and "thank you"</p>
                 <p>Respect your parents, teachers, and friends</p>
                 <p>Sharing makes everyone happy</p>
             </details>
         </section>
-       <section id="math" class="fun-section">
-    <h2>Can you solve this challenge? </h2>
-    <div class="math-container">
-        <p id="question">What is (2*4)+5-6/2 ?</p>
-        <input type="number" id="answer" placeholder="Your answer">
-        <button id="checkAnswer">Check Answer</button>
-        <p id="result"></p>
-    </div>
-</section>
-<section id="sound-game">
-    <h2>Sound & Match Game 🔊</h2>
+        <section id="math" class="fun-section">
+            <h2>Can you solve this challenge? </h2>
+            <div class="math-container">
+                <p id="question">What is (2*4)+5-6/2 ?</p>
+                <input type="number" id="answer" placeholder="Your answer">
+                <button id="checkAnswer">Check Answer</button>
+                <p id="result"></p>
+            </div>
+        </section>
+        <section id="sound-game">
+            <h2>Sound & Match Game 🔊</h2>
 
-    <div class="game-container">
+            <div class="game-container">
 
-        <!-- LEFT -->
-        <div class="left-side">
-            <div class="drop-zone" id="dropZone">
-                Drop the correct image here
+                <!-- LEFT -->
+                <div class="left-side">
+                    <div class="drop-zone" id="dropZone">
+                        Drop the correct image here
+                    </div>
+
+                    <button id="playSoundBtn">Play Sound</button>
+
+                    <p id="soundResult"></p>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="right-side images">
+                    <img src="images/dog.webp" draggable="true" data-name="dog">
+                    <img src="images/cat.avif" draggable="true" data-name="cat">
+                    <img src="images/bird.jfif" draggable="true" data-name="bird">
+                    <img src="images/duck.jfif" draggable="true" data-name="duck">
+                    <img src="images/horse.jfif" draggable="true" data-name="horse">
+                    <img src="images/cow.jfif" draggable="true" data-name="cow">
+                </div>
+
+            </div>
+        </section>
+        <section id="activity">
+            <h2>Track Your Activity!</h2>
+
+            <div class="activity-item">
+                <span class="icon">🖌️</span>
+                <progress id="drawingProgress" value="30" max="100"></progress>
+                <span class="value">30%</span>
             </div>
 
-            <button id="playSoundBtn">Play Sound</button>
+            <div class="activity-item">
+                <span class="icon">📚</span>
+                <meter id="readingMeter" value="70" min="0" max="100"></meter>
+                <span class="value">70%</span>
+            </div>
 
-            <p id="soundResult"></p>
-        </div>
+            <div class="activity-item">
+                <span class="icon">🏃‍♂️</span>
+                <progress id="exerciseProgress" value="50" max="100"></progress>
+                <span class="value">50%</span>
+            </div>
 
-        <!-- RIGHT -->
-        <div class="right-side images">
-            <img src="images/dog.webp" draggable="true" data-name="dog">
-            <img src="images/cat.avif" draggable="true" data-name="cat">
-            <img src="images/bird.jfif" draggable="true" data-name="bird">
-            <img src="images/duck.jfif" draggable="true" data-name="duck">
-            <img src="images/horse.jfif" draggable="true" data-name="horse">
-            <img src="images/cow.jfif" draggable="true" data-name="cow">
-        </div>
 
-    </div>
-</section>
-   <section id="activity">
-    <h2>Track Your Activity!</h2>
-
-    <div class="activity-item">
-        <span class="icon">🖌️</span>
-        <progress id="drawingProgress" value="30" max="100"></progress>
-        <span class="value">30%</span>
-    </div>
-
-    <div class="activity-item">
-        <span class="icon">📚</span>
-        <meter id="readingMeter" value="70" min="0" max="100"></meter>
-        <span class="value">70%</span>
-    </div>
-
-    <div class="activity-item">
-        <span class="icon">🏃‍♂️</span>
-        <progress id="exerciseProgress" value="50" max="100"></progress>
-        <span class="value">50%</span>
-    </div>
-
-    
-</section>
+        </section>
 
 
 
     </main>
     <section id="rate" class="fun-section">
-    <h2>Rate Your Experience</h2>
-    <div class="rating-container">
-        <label for="rating">How much do you like TinyGenius?</label>
-        <input type="range" id="rating" name="rating" min="1" max="10" value="7">
-        <span id="ratingValue">7</span>/10
-    </div>
-</section>
+        <h2>Rate Your Experience</h2>
+        <div class="rating-container">
+            <label for="rating">How much do you like TinyGenius?</label>
+            <input type="range" id="rating" name="rating" min="1" max="10" value="7">
+            <span id="ratingValue">7</span>/10
+        </div>
+    </section>
     <footer>
         <section id="contact">
-    <h2>Contact Us</h2>
-    <div class="contact-content">
-    <section id="imgform">
-        <img src="./images/formImg.jpg" alt="">
-    </section>
-    <section id="form">
-    <form>
-        <label for="name">Name:</label>
-<input type="text" id="name" name="name" placeholder="Enter your name" 
-       pattern=".{3,}" title="Name must be at least 3 characters" required>
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <section id="imgform">
+                    <img src="./images/formImg.jpg" alt="">
+                </section>
+                <section id="form">
+                    <form>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" pattern=".{3,}"
+                            title="Name must be at least 3 characters" required>
 
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-        <label for="message">Message:</label>
-        <textarea id="messageInput" name="message" rows="3" placeholder="Write your message here" required></textarea>
+                        <label for="message">Message:</label>
+                        <textarea id="messageInput" name="message" rows="3" placeholder="Write your message here"
+                            required></textarea>
 
-        <button type="submit">Send</button>
-    </form>
-    
-    </section>
-</div>
-</section>
-<section id="footer">
-    <div class="footer-icons">
-        <a href="https://www.facebook.com/yasmine.hosny.142/" target="_blank">
-            <i class="fab fa-facebook-f"></i>
-        </a>
-        <a href="mailto:yasminehosny930@gmail.com">
-            <i class="fas fa-envelope"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/yasmin-hosny-a5803b3a3" target="_blank">
-            <i class="fab fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/yasminehosny/" target="_blank">
-            <i class="fab fa-github"></i>
-        </a>
-    </div>
-    <p> © Yasmine Hosny|2026 </p>
-    
-</section>
+                        <button type="submit">Send</button>
+                    </form>
+
+                </section>
+            </div>
+        </section>
+        <section id="footer">
+            <div class="footer-icons">
+                <a href="https://www.facebook.com/yasmine.hosny.142/" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="mailto:yasminehosny930@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/yasmin-hosny-a5803b3a3" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/yasminehosny/" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            <p> © Yasmine Hosny|2026 </p>
+
+        </section>
 
 
     </footer>
@@ -848,93 +866,93 @@ button:hover{
         canvas.onmouseup = () => drawing = false;
         canvas.onmouseleave = () => drawing = false;
 
-// Rate Section
-    const rating = document.getElementById('rating');
-    const ratingValue = document.getElementById('ratingValue');
-    rating.addEventListener('input', () => {
-        ratingValue.textContent = rating.value;
-    });
+        // Rate Section
+        const rating = document.getElementById('rating');
+        const ratingValue = document.getElementById('ratingValue');
+        rating.addEventListener('input', () => {
+            ratingValue.textContent = rating.value;
+        });
 
-    // Math Section
-    const question = document.getElementById('question');
-    const answerInput = document.getElementById('answer');
-    const result = document.getElementById('result');
-    const checkBtn = document.getElementById('checkAnswer');
+        // Math Section
+        const question = document.getElementById('question');
+        const answerInput = document.getElementById('answer');
+        const result = document.getElementById('result');
+        const checkBtn = document.getElementById('checkAnswer');
 
-    // حساب الناتج باستخدام eval
-    const correctAnswer = eval("(2*4)+5-6/2"); // 2*4=8, 8+5=13, 13-3=10
+      
+        const correctAnswer = eval("(2*4)+5-6/2"); 
 
-    checkBtn.addEventListener('click', () => {
-        const userAnswer = Number(answerInput.value);
-        if(userAnswer === correctAnswer){
-            result.textContent = "Correct! 🎉";
-        } else {
-            result.textContent = "Try again! ❌";
-        }
-    });
-     /* sounds data */
-   const sounds = {
-    dog: "sounds/dog.mpeg",
-    cat: "sounds/cat.mpeg",
-    bird: "sounds/bird.mpeg",
-    duck: "sounds/duck.mpeg",
-    cow:"sounds/cow.mpeg",
-    horse:"sounds/horse.mpeg"
-};
+        checkBtn.addEventListener('click', () => {
+            const userAnswer = Number(answerInput.value);
+            if (userAnswer === correctAnswer) {
+                result.textContent = "Correct! 🎉";
+            } else {
+                result.textContent = "Try again! ❌";
+            }
+        });
+        /* sounds data */
+        const sounds = {
+            dog: "sounds/dog.mpeg",
+            cat: "sounds/cat.mpeg",
+            bird: "sounds/bird.mpeg",
+            duck: "sounds/duck.mpeg",
+            cow: "sounds/cow.mpeg",
+            horse: "sounds/horse.mpeg"
+        };
 
-let currentSound = "";
-let draggedItem = "";
-let audio = new Audio();
+        let currentSound = "";
+        let draggedItem = "";
+        let audio = new Audio();
 
-// ▶️ play random sound (SAFE WAY)
-document.getElementById("playSoundBtn").addEventListener("click", async () => {
-    const keys = Object.keys(sounds);
-    const randomKey = keys[Math.floor(Math.random() * keys.length)];
-    currentSound = randomKey;
+        //  play random sound (SAFE WAY)
+        document.getElementById("playSoundBtn").addEventListener("click", async () => {
+            const keys = Object.keys(sounds);
+            const randomKey = keys[Math.floor(Math.random() * keys.length)];
+            currentSound = randomKey;
 
-    // وقف أي صوت شغال
-    audio.pause();
-    audio.currentTime = 0;
+           
+            audio.pause();
+            audio.currentTime = 0;
 
-    // أنشئ Audio جديد (مهم)
-    audio = new Audio(sounds[randomKey]);
-    audio.preload = "auto";
+           
+            audio = new Audio(sounds[randomKey]);
+            audio.preload = "auto";
 
-    try {
-        await audio.play(); // لازم await
-        console.log("Sound playing:", currentSound);
-    } catch (err) {
-        console.warn("Audio blocked, click again", err);
-    }
+            try {
+                await audio.play(); 
+                console.log("Sound playing:", currentSound);
+            } catch (err) {
+                console.warn("Audio blocked, click again", err);
+            }
 
-    document.getElementById("soundResult").textContent = "";
-});
+            document.getElementById("soundResult").textContent = "";
+        });
 
-// 🖱️ drag
-document.querySelectorAll(".images img").forEach(img => {
-    img.addEventListener("dragstart", e => {
-        draggedItem = e.target.dataset.name;
-    });
-});
+        // 🖱️ drag
+        document.querySelectorAll(".images img").forEach(img => {
+            img.addEventListener("dragstart", e => {
+                draggedItem = e.target.dataset.name;
+            });
+        });
 
-// 📥 drop
-const dropZone = document.getElementById("dropZone");
-dropZone.addEventListener("dragover", e => e.preventDefault());
+        // 📥 drop
+        const dropZone = document.getElementById("dropZone");
+        dropZone.addEventListener("dragover", e => e.preventDefault());
 
-dropZone.addEventListener("drop", () => {
-    const result = document.getElementById("soundResult");
+        dropZone.addEventListener("drop", () => {
+            const result = document.getElementById("soundResult");
 
-    if (draggedItem === currentSound) {
-        audio.pause();
-        audio.currentTime = 0;
+            if (draggedItem === currentSound) {
+                audio.pause();
+                audio.currentTime = 0;
 
-        result.textContent = "Great Job! 🎉👏";
-        result.style.color = "green";
-    } else {
-        result.textContent = "Oops! Try Again 😄";
-        result.style.color = "red";
-    }
-});
+                result.textContent = "Great Job! 🎉👏";
+                result.style.color = "green";
+            } else {
+                result.textContent = "Oops! Try Again 😄";
+                result.style.color = "red";
+            }
+        });
     </script>
 </body>
 
